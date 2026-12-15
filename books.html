@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books | BookVerse</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .books-section {
+            padding: 50px 8%;
+            background: #f8f4ed;
+            min-height: 70vh;
+        }
+
+        .books-section h1 {
+            text-align: center;
+            color: #5b3927;
+            margin-bottom: 12px;
+        }
+
+        .books-intro {
+            text-align: center;
+            color: #725b4b;
+            margin-bottom: 35px;
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 25px;
+        }
+
+        .book-card {
+            background: #fff;
+            padding: 22px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .book-cover {
+            height: 170px;
+            background: #eadcc9;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            margin-bottom: 18px;
+        }
+
+        .book-card h3 {
+            color: #5b3927;
+            margin-bottom: 8px;
+        }
+
+        .book-card p {
+            color: #725b4b;
+            margin-bottom: 10px;
+        }
+
+        .book-price {
+            font-weight: bold;
+            color: #8b542f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="books-section">
+        <h1>Explore Our Books</h1>
+        <p class="books-intro">
+            Discover your next favourite book at BookVerse.
+        </p>
+
+        <div class="book-grid">
+
+            <div class="book-card">
+                <div class="book-cover">📘</div>
+                <h3>Atomic Habits</h3>
+                <p>By James Clear</p>
+                <p class="book-price">₹399</p>
+            </div>
+
+            <div class="book-card">
+                <div class="book-cover">📕</div>
+                <h3>The Alchemist</h3>
+                <p>By Paulo Coelho</p>
+                <p class="book-price">₹299</p>
+            </div>
+
+            <div class="book-card">
+                <div class="book-cover">📗</div>
+                <h3>Rich Dad Poor Dad</h3>
+                <p>By Robert Kiyosaki</p>
+                <p class="book-price">₹349</p>
+            </div>
+
+            <div class="book-card">
+                <div class="book-cover">📙</div>
+                <h3>Ikigai</h3>
+                <p>By Hector Garcia</p>
+                <p class="book-price">₹279</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+BOOKVERSE — NIHAL FILE PACKAGE
+
+Assigned HTML files:
+- about.html
+- contact.html
+- faq.html
+- 404.html
+
+IMPORTANT:
+1. These are your assigned page files only.
+2. Copy these HTML files directly into the main online-bookstore repository folder,
+   beside index.html. Do not create another BookVerse folder inside the repository.
+3. Do not replace or delete Nandani's shared css/ or js/ folders.
+4. These pages use the shared styles/scripts at css/style.css, css/responsive.css,
+   js/app.js and/or js/books.js. Those shared files should already exist in the main project.
+5. Save your files, test with Live Server, then wait for Nandani's instruction before pushing.
+6. Before pushing, run git pull origin main. Never use git push --force.
